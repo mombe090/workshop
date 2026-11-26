@@ -83,7 +83,5 @@ module "talos_cluster" {
   talos_tools_extensions   = var.talos_tools_extensions
   cluster_inline_manifests = local.cluster_inline_manifests
 
-  # Craftarc Proxmox VM layer boots factory nocloud disk images — the installer
-  # must be platform-matched (fix: was hardcoded metal-installer).
   platform = "nocloud"
 }
