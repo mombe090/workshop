@@ -2,7 +2,7 @@
 
 ```hcl
 module "talos_cluster" {
-  source = "git::ssh://git@ssh-git.prod.home.mombesoft.com/homelab/tf-modules.git//src/talos-cluster?ref=main"
+  source = "git::ssh://git@code.home.mombesoft.com/homelab/tf-modules.git//src/talos-cluster?ref=main"
 
   cluster_name       = "lab-k8s-cluster"
   cluster_endpoint   = "https://192.168.10.60:6443"
